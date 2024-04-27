@@ -44,6 +44,7 @@ Copy code
 - Navigate to the top right corner of the page.
 - Click on the "Login" button.
 - You will be redirected to the Google login page.
+https://private-user-images.githubusercontent.com/145172249/326160227-dde018ec-4163-4452-ad6e-7f6527498f63.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTQyMDA1MDEsIm5iZiI6MTcxNDIwMDIwMSwicGF0aCI6Ii8xNDUxNzIyNDkvMzI2MTYwMjI3LWRkZTAxOGVjLTQxNjMtNDQ1Mi1hZDZlLTdmNjUyNzQ5OGY2My5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNDI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDQyN1QwNjQzMjFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kMzM1YWQ1MGViODQ4NmVjMWY4NjQwMzJjNzAxYzdhMDI4MzAwYWE0MDJhM2E4MDI2MDI0MzUzMWZjOTcxNWUyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.Nfamj5lBLTTVrgn3CImGyOQtywAzF7D4c6SanG94JhI
 - Enter your Google email and password to log in.
 - After providing your credentials, click "Sign in" or press "Enter".
 - After successful authentication, you will be redirected back to the application interface, logged in and ready to use the features.
