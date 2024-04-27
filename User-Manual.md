@@ -79,8 +79,6 @@ On the homepage, you'll likely see a section dedicated to browsing projects. Thi
 
 - **Sign Up/Login**: Locate the sign-up or login button, usually in the top right corner of the homepage. Follow the prompts to create an account or log in to your existing profile.
 
-![Alt text for the image](https://private-user-images.githubusercontent.com/145172249/326160166-1b659398-aee7-42f5-9d3a-783fdb9c9af4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTQyMDA1MDEsIm5iZiI6MTcxNDIwMDIwMSwicGF0aCI6Ii8xNDUxNzIyNDkvMzI2MTYwMTY2LTFiNjU5Mzk4LWFlZTctNDJmNS05ZDNhLTc4M2ZkYjljOWFmNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNDI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDQyN1QwNjQzMjFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wMjhjMTAyZmE1NzRmYzhmMjMzMjllYTY3M2QyNDBhYWU0YWMzYWNjYThmYTMxODg4YWZhYWRjNzg4NmQyZmViJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.1U5DaGeHRYomXb4GjsdFqMDmWVk8UkNzoyWQ86gpegY)
-
 - **Build Your Profile**: Once logged in, navigate to your profile settings. This is where you can add details like your name, a professional summary, your areas of expertise, and a link to your website or portfolio (if applicable).
 - **Upload Projects**: Skippy likely has a dedicated section for uploading your development projects. This section might be named "Projects," "Portfolio," or something similar. Follow the platform's instructions on adding project descriptions, screenshots, and any relevant links.
 
