@@ -9,36 +9,28 @@
 - Before running the application, make sure you have the necessary dependencies installed. You can install them using npm (Node Package Manager) by running the following command in your terminal:
 npm install @headlessui/react cloudinary jsonwebtoken @types/jsonwebtoken graphql-request next-auth
 
-csharp
-Copy code
 
 ### 3. Development Setup: 
 - Initialize the GrafBase SDK configuration by running:
 npx grafbase init -- --config-format
 
-bash
-Copy code
 
 ### 4. Development Environment:
 - To start the application in development mode, run the following command:
 npx grafbase@0.25 dev
 
-vbnet
-Copy code
 
 ### 5. Building the Application:
 - Once development is complete and you're ready to deploy the application, build it using the following command:
 npm run build
 
-sql
-Copy code
+
 
 ### 6. Running the Application:
 - After building, start the application in development mode using:
 npm run dev
 
-vbnet
-Copy code
+
 
 ## Use Instructions
 
