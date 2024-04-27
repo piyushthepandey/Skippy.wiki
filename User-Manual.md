@@ -1,5 +1,3 @@
-# User Manual
-
 ## Installation
 
 ### 1. Accessing the Application:
